@@ -1,0 +1,28 @@
+{
+  "name": "blyx-row-stride-align",
+  "displayName": "Row Stride Align for Blyx",
+  "publisher": "RahulChaube",
+  "version": "0.1.1",
+  "description": "Calculate padded scanline storage in bytes for a packed pixel format at a byte alignment.",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Snippets"
+  ],
+  "icon": "icon.png",
+  "homepage": "https://nest.blyx-lang.space/packages/row_stride_align.html",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rahulchaube1/blyx-row-stride-align.git"
+  },
+  "contributes": {
+    "snippets": [
+      {
+        "language": "blyx",
+        "path": "./snippets.json"
+      }
+    ]
+  }
+}

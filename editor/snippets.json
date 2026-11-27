@@ -1,0 +1,12 @@
+{
+  "row_stride_align": {
+    "prefix": "row_stride_align",
+    "body": "row_stride_align(${1:pixels}, ${2:bits_per_pixel}, ${3:alignment})",
+    "description": "Row Stride Align \u00b7 Calculate padded scanline storage in bytes for a packed pixel format at a byte alignment."
+  },
+  "Import row_stride_align": {
+    "prefix": "use_row_stride_align",
+    "body": "use vendor::row_stride_align::row_stride_align;",
+    "description": "Import the installed Row Stride Align module"
+  }
+}
